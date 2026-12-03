@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import {
-  ArrowUpRight, Code2, Github, Instagram, Menu, MessageCircle,
-  Send, Shirt, Youtube, X, Layers3, ExternalLink
+  ArrowUpRight, Code2, Menu, Send, Shirt, Youtube, X, Layers3, Bot
 } from "lucide-react";
 
 const socials = [
@@ -12,6 +11,14 @@ const socials = [
 ];
 
 const projects = [
+  {
+    name: "JARVIS Desktop",
+    type: "Голосовой AI-ассистент для ПК",
+    description: "Голосовой помощник для рабочего стола: распознаёт речь, отвечает с помощью локальной AI-модели и озвучивает ответы. Проект активно развивается.",
+    status: "В разработке",
+    href: "https://github.com/artemkolba321-spec/JARVIS",
+    icon: Bot
+  },
   {
     name: "Zuno",
     type: "Социальная сеть",
@@ -89,7 +96,7 @@ function App() {
         <section className="section projects-section" id="projects">
           <div className="section-heading">
             <div><div className="eyebrow">ЧТО Я СОЗДАЮ</div><h2>Проекты<span className="accent">.</span></h2></div>
-            <p>Не только рассказываю о технологиях,<br/>но и создаю собственные продукты.</p>
+            <p>Не только рассказываю о технологиях,<br/>но и создаю собственные продукты — от веб-сервисов до desktop AI.</p>
           </div>
           <div className="project-grid">
             {projects.map((project, index) => {
