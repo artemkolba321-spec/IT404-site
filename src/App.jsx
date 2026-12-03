@@ -104,6 +104,7 @@ function JarvisLanding() {
 }
 
 function App() {
+  if (window.location.pathname.replace(/\/$/, "") === "/jarvis") return <JarvisLanding />;
   const [apiStatus, setApiStatus] = useState("Проверяем соединение…");
   useEffect(() => {
     fetch("/api/health").then(r => r.json()).then(data => {
