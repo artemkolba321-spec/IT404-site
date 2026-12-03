@@ -63,7 +63,7 @@ function Header({ onJarvisPage = false }) {
 function JarvisLanding() {
   return (
     <div className="site-shell jarvis-page">
-      <Header />
+      <Header onJarvisPage />
       <main>
         <section className="section jarvis-hero" id="home">
           <div className="jarvis-copy">
