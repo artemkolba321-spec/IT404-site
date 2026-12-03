@@ -45,12 +45,12 @@ const projects = [
   }
 ];
 
-function Header() {
+function Header({ onJarvisPage = false }) {
   const [open, setOpen] = useState(false);
-  const links = [["Главная", "#home"], ["Проекты", "#projects"], ["Соцсети", "#socials"], ["Контакты", "#contact"]];
+  const links = onJarvisPage ? [["Главная", "/#home"], ["Проекты", "/#projects"], ["Соцсети", "/#socials"], ["Контакты", "/#contact"]] : [["Главная", "#home"], ["Проекты", "#projects"], ["Соцсети", "#socials"], ["Контакты", "#contact"]];
   return (
     <header className="header">
-      <a className="brand" href="#home" aria-label="IT404 — главная"><span className="brand-mark">404</span><span>IT404</span></a>
+      <a className="brand" href={onJarvisPage ? "/" : "#home"} aria-label="IT404 — главная"><span className="brand-mark">404</span><span>IT404</span></a>
       <nav className={open ? "nav nav-open" : "nav"}>
         {links.map(([label, href]) => <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>)}
       </nav>
