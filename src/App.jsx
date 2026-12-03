@@ -16,7 +16,7 @@ const projects = [
     type: "Голосовой AI-ассистент для ПК",
     description: "Голосовой помощник для рабочего стола: распознаёт речь, отвечает с помощью локальной AI-модели и озвучивает ответы. Проект активно развивается.",
     status: "В разработке",
-    href: "/jarvis",
+    href: "https://github.com/artemkolba321-spec/JARVIS",
     icon: Bot
   },
   {
@@ -60,51 +60,7 @@ function Header({ onJarvisPage = false }) {
   );
 }
 
-function JarvisLanding() {
-  return (
-    <div className="site-shell jarvis-page">
-      <Header onJarvisPage />
-      <main>
-        <section className="section jarvis-hero" id="home">
-          <div className="jarvis-copy">
-            <div className="eyebrow"><span className="pulse"/> ПРОЕКТ IT404 · DESKTOP AI</div>
-            <h1>Твой голос.<br/><span>Твой JARVIS.</span></h1>
-            <p className="hero-text">Персональный голосовой AI-ассистент для компьютера. Скажи команду, задай вопрос — JARVIS услышит тебя и ответит голосом.</p>
-            <div className="hero-actions">
-              <a className="button button-primary" href="https://github.com/artemkolba321-spec/JARVIS" target="_blank" rel="noreferrer">Исходный код <Github size={17}/></a>
-              <a className="button button-ghost" href="/#projects">Все проекты IT404 <ArrowUpRight size={17}/></a>
-            </div>
-            <div className="hero-note"><Code2 size={16}/> Desktop · Голосовое управление · Локальный AI</div>
-          </div>
-          <div className="jarvis-visual">
-            <div className="jarvis-ring ring-a"/><div className="jarvis-ring ring-b"/>
-            <div className="jarvis-core"><Bot size={82}/><span>JARVIS</span><small>VOICE ASSISTANT</small></div>
-            <div className="jarvis-tag tag-a">● LISTENING</div><div className="jarvis-tag tag-b">AI · LOCAL</div>
-          </div>
-        </section>
-        <section className="ticker"><div>JARVIS <span>✳</span> LISTEN <span>✳</span> THINK <span>✳</span> SPEAK <span>✳</span> YOUR DESKTOP ASSISTANT <span>✳</span></div></section>
-        <section className="section jarvis-features">
-          <div className="section-heading"><div><div className="eyebrow">ВОЗМОЖНОСТИ</div><h2>Больше, чем чат<span className="accent">.</span></h2></div><p>Ассистент, который живёт рядом<br/>с тобой на рабочем столе.</p></div>
-          <div className="project-grid">
-            <article className="project-card"><span className="project-icon"><MessageCircle size={21}/></span><h3>Голосовой диалог</h3><p>Распознавание речи, активация голосовым словом и ответы без необходимости печатать.</p></article>
-            <article className="project-card"><span className="project-icon"><BrainCircuit size={21}/></span><h3>Локальный AI</h3><p>Подключение к Ollama и локальной языковой модели. Данные и обработка остаются на твоём компьютере.</p></article>
-            <article className="project-card"><span className="project-icon"><AudioLines size={21}/></span><h3>Ответ голосом</h3><p>Синтез речи и потоковая озвучка ответов, чтобы диалог звучал естественно.</p></article>
-          </div>
-        </section>
-        <section className="social-section"><div className="section jarvis-platforms">
-          <div className="eyebrow">ПЛАТФОРМЫ</div><h2>Развиваем JARVIS<br/><span className="accent">для разных устройств.</span></h2>
-          <div className="platform-row"><span><Monitor size={20}/> Windows</span><span><Laptop size={20}/> Linux</span><span><Smartphone size={20}/> Android</span></div>
-          <p>Сборки и поддержка платформ находятся в разработке. Следи за обновлениями в репозитории проекта.</p>
-          <a className="button button-primary" href="https://github.com/artemkolba321-spec/JARVIS" target="_blank" rel="noreferrer">Следить за разработкой <ArrowUpRight size={17}/></a>
-        </div></section>
-      </main>
-      <footer className="footer"><a className="brand" href="/"><span className="brand-mark">404</span><span>IT404</span></a><span>© {new Date().getFullYear()} IT404 · JARVIS Desktop</span><a href="/#projects">На главную ↗</a></footer>
-    </div>
-  );
-}
-
 function App() {
-  if (window.location.pathname.replace(/\/$/, "") === "/jarvis") return <JarvisLanding />;
   const [apiStatus, setApiStatus] = useState("Проверяем соединение…");
   useEffect(() => {
     fetch("/api/health").then(r => r.json()).then(data => {
