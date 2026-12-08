@@ -7,7 +7,7 @@ const socials = [
   { name: "YouTube", detail: "Видео о программировании и технологиях", url: "https://www.youtube.com/@artem-IT404", icon: Youtube },
   { name: "Telegram", detail: "Новости и общение", url: "https://t.me/artem_IT404", icon: Send },
   { name: "Boosty", detail: "Поддержать IT404 и эксклюзивные материалы", url: "https://boosty.to/artem.it404", icon: Layers3 },
-  // { name: "ВКонтакте", detail: "Сообщество IT404", url: "#", icon: MessageCircle }
+  { name: "ВКонтакте", detail: "Сообщество IT404", url: "https://vk.ru/artem_it404", icon: MessageCircle }
 ];
 
 const projects = [
