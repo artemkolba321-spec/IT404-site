@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://it404-com.onrender.com/sitemap.xml
